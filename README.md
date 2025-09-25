@@ -1,1 +1,2 @@
 # -IoT-Based-Multi-Staged-Security-System
+In this project ,our main focus was to make an IoT-based 2 staged security system using the NodeMCU ESP8266 module, an ESP-32 cam module and the Telegram app. When there is any movement at the point where the security system is connected, it can be viewed through the Telegram app and we will be able to pan and tilt an ESP32-CAM to be sure about the movement. And we have been able to implement this application by this project properly.
